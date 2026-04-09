@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+career_history.db
+.streamlit/
